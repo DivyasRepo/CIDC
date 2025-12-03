@@ -1,0 +1,402 @@
+{
+  "status": "success",
+  "message": "Form processed successfully",
+  "metadata": {
+    "total_fields": 23,
+    "total_categories": 7,
+    "categories": [
+      "Patient Information",
+      "Insurance Information",
+      "Reason for Visit",
+      "Medical History",
+      "Lifestyle",
+      "Pharmacy",
+      "Signature"
+    ]
+  },
+  "hierarchical_data": {
+    "Patient Information": {
+      "Name": {
+        "field_label": "Name",
+        "field_value": "",
+        "coordinates": {
+          "x0": 42.84,
+          "y0": 48.6,
+          "x1": 427.8,
+          "y1": 65.28
+        },
+        "field_flags": 0
+      },
+      "Date of Birth": {
+        "field_label": "DOB (MM/DD/YYYY):",
+        "field_value": "",
+        "coordinates": {
+          "x0": 527.4,
+          "y0": 48.6,
+          "x1": 602.52,
+          "y1": 65.28
+        },
+        "field_flags": 0
+      },
+      "Address": {
+        "field_label": "Address:",
+        "field_value": "",
+        "coordinates": {
+          "x0": 55.68,
+          "y0": 98.88,
+          "x1": 427.8,
+          "y1": 115.56
+        },
+        "field_flags": 0
+      },
+      "City": {
+        "field_label": "City:",
+        "field_value": "",
+        "coordinates": {
+          "x0": 55.68,
+          "y0": 117.24,
+          "x1": 283.8,
+          "y1": 133.92
+        },
+        "field_flags": 0
+      },
+      "State": {
+        "field_label": "State:",
+        "field_value": "",
+        "coordinates": {
+          "x0": 292.56,
+          "y0": 117.24,
+          "x1": 359.28,
+          "y1": 133.92
+        },
+        "field_flags": 0
+      },
+      "Zip Code": {
+        "field_label": "Zip Code:",
+        "field_value": "",
+        "coordinates": {
+          "x0": 368.04,
+          "y0": 117.24,
+          "x1": 427.8,
+          "y1": 133.92
+        },
+        "field_flags": 0
+      },
+      "Phone": {
+        "field_label": "Phone:",
+        "field_value": "",
+        "coordinates": {
+          "x0": 527.4,
+          "y0": 98.88,
+          "x1": 602.52,
+          "y1": 115.56
+        },
+        "field_flags": 0
+      },
+      "Email": {
+        "field_label": "Email:",
+        "field_value": "",
+        "coordinates": {
+          "x0": 527.4,
+          "y0": 117.24,
+          "x1": 602.52,
+          "y1": 133.92
+        },
+        "field_flags": 0
+      },
+      "Other": {
+        "Other": false
+      },
+      "Other_raw": [
+        {
+          "field_label": "Other",
+          "field_value": "Off",
+          "coordinates": {
+            "x0": 55.56,
+            "y0": 70.8,
+            "x1": 63.84,
+            "y1": 78.24
+          },
+          "field_flags": 49152
+        },
+        {
+          "field_label": "Other",
+          "field_value": "Off",
+          "coordinates": {
+            "x0": 91.08,
+            "y0": 70.8,
+            "x1": 99.36,
+            "y1": 78.24
+          },
+          "field_flags": 49152
+        }
+      ]
+    },
+    "Insurance Information": {
+      "Provider": {
+        "field_label": "Insurance Provider:",
+        "field_value": "",
+        "coordinates": {
+          "x0": 126.96,
+          "y0": 180.24,
+          "x1": 427.8,
+          "y1": 196.92
+        },
+        "field_flags": 0
+      },
+      "Policy Number": {
+        "field_label": "Policy Number:",
+        "field_value": "",
+        "coordinates": {
+          "x0": 527.4,
+          "y0": 180.24,
+          "x1": 602.52,
+          "y1": 196.92
+        },
+        "field_flags": 0
+      }
+    },
+    "Reason for Visit": {
+      "Chief Complaint": {
+        "field_label": "Primary Reason for Visit:",
+        "field_value": "",
+        "coordinates": {
+          "x0": 126.96,
+          "y0": 283.68,
+          "x1": 602.16,
+          "y1": 311.28
+        },
+        "field_flags": 0
+      },
+      "Duration": {
+        "field_label": "Duration:",
+        "field_value": "",
+        "coordinates": {
+          "x0": 126.96,
+          "y0": 325.2,
+          "x1": 427.8,
+          "y1": 341.88
+        },
+        "field_flags": 0
+      }
+    },
+    "Medical History": {
+      "Medications": {
+        "field_label": "Medications:",
+        "field_value": "",
+        "coordinates": {
+          "x0": 55.68,
+          "y0": 420.48,
+          "x1": 427.8,
+          "y1": 465.6
+        },
+        "field_flags": 0
+      },
+      "Allergies": {
+        "field_label": "Allergies:",
+        "field_value": "",
+        "coordinates": {
+          "x0": 527.4,
+          "y0": 420.48,
+          "x1": 602.52,
+          "y1": 465.6
+        },
+        "field_flags": 0
+      },
+      "Diabetes": {
+        "Diabetes": false,
+        "Hypertension": false,
+        "Asthma": false
+      },
+      "Diabetes_raw": [
+        {
+          "field_label": "Diabetes",
+          "field_value": "",
+          "coordinates": {
+            "x0": 367.32,
+            "y0": 366.72,
+            "x1": 375.6,
+            "y1": 374.16
+          },
+          "field_flags": 0
+        },
+        {
+          "field_label": "Hypertension",
+          "field_value": "",
+          "coordinates": {
+            "x0": 440.04,
+            "y0": 366.72,
+            "x1": 448.32,
+            "y1": 374.16
+          },
+          "field_flags": 0
+        },
+        {
+          "field_label": "Asthma",
+          "field_value": "",
+          "coordinates": {
+            "x0": 367.32,
+            "y0": 381.24,
+            "x1": 375.6,
+            "y1": 388.68
+          },
+          "field_flags": 0
+        }
+      ],
+      "Heart Disease": {
+        "Heart Disease": false
+      },
+      "Heart Disease_raw": [
+        {
+          "field_label": "Heart Disease",
+          "field_value": "",
+          "coordinates": {
+            "x0": 527.4,
+            "y0": 366.72,
+            "x1": 535.68,
+            "y1": 374.16
+          },
+          "field_flags": 0
+        }
+      ]
+    },
+    "Lifestyle": {
+      "Occupation": {
+        "field_label": "Occupation:",
+        "field_value": "",
+        "coordinates": {
+          "x0": 140.04,
+          "y0": 549.12,
+          "x1": 427.8,
+          "y1": 565.8
+        },
+        "field_flags": 0
+      },
+      "Tobacco": {
+        "Tobacco Use": false,
+        "Alcohol Use": false
+      },
+      "Tobacco_raw": [
+        {
+          "field_label": "Tobacco Use",
+          "field_value": "Off",
+          "coordinates": {
+            "x0": 55.56,
+            "y0": 485.64,
+            "x1": 63.84,
+            "y1": 493.08
+          },
+          "field_flags": 49152
+        },
+        {
+          "field_label": "Alcohol Use",
+          "field_value": "Off",
+          "coordinates": {
+            "x0": 55.56,
+            "y0": 500.16,
+            "x1": 63.84,
+            "y1": 507.6
+          },
+          "field_flags": 49152
+        }
+      ]
+    },
+    "Pharmacy": {
+      "Pharmacy Name": {
+        "field_label": "Pharmacy Name:",
+        "field_value": "",
+        "coordinates": {
+          "x0": 126.96,
+          "y0": 610.32,
+          "x1": 427.8,
+          "y1": 626.88
+        },
+        "field_flags": 0
+      },
+      "Pharmacy Phone": {
+        "field_label": "Pharmacy Phone:",
+        "field_value": "",
+        "coordinates": {
+          "x0": 527.4,
+          "y0": 610.32,
+          "x1": 602.52,
+          "y1": 626.88
+        },
+        "field_flags": 0
+      }
+    },
+    "Signature": {
+      "Signature": {
+        "field_label": "Signature",
+        "field_value": "",
+        "coordinates": {
+          "x0": 55.68,
+          "y0": 720.24,
+          "x1": 300.24,
+          "y1": 747.84
+        },
+        "field_flags": 0
+      },
+      "Date": {
+        "field_label": "Date:",
+        "field_value": "",
+        "coordinates": {
+          "x0": 400.2,
+          "y0": 720.24,
+          "x1": 602.52,
+          "y1": 747.84
+        },
+        "field_flags": 0
+      }
+    }
+  },
+  "dummy_filled_data": {
+    "Patient Information": {
+      "Name": "Daniel Garcia",
+      "Date of Birth": "01/30/1992",
+      "Address": "4728 Walnut Rd",
+      "City": "Columbus",
+      "State": "LA",
+      "Zip Code": "82283",
+      "Phone": "(315) 756-3114",
+      "Email": "jessica.rodriguez@yahoo.com",
+      "Other": {
+        "Checked": false
+      }
+    },
+    "Insurance Information": {
+      "Provider": "Anthem",
+      "Policy Number": "POL748368"
+    },
+    "Reason for Visit": {
+      "Chief Complaint": "Headache and fever",
+      "Duration": "2 weeks"
+    },
+    "Medical History": {
+      "Medications": "Atorvastatin 20mg",
+      "Allergies": "Shellfish (Swelling)",
+      "Diabetes": {
+        "Diabetes": true
+      },
+      "Heart Disease": {
+        "Heart Disease": false
+      }
+    },
+    "Lifestyle": {
+      "Occupation": "Teacher",
+      "Tobacco": {
+        "Current": false,
+        "Former": false,
+        "Never": false
+      }
+    },
+    "Pharmacy": {
+      "Pharmacy Name": "Target Pharmacy",
+      "Pharmacy Phone": "(655) 865-3477"
+    },
+    "Signature": {
+      "Signature": "Robert Anderson",
+      "Date": "12/03/2025"
+    }
+  }
+}

@@ -1,0 +1,837 @@
+{
+  "status": "success",
+  "message": "Form processed successfully",
+  "metadata": {
+    "total_fields": 31,
+    "total_categories": 6,
+    "categories": [
+      "Patient Information",
+      "Insurance Information",
+      "Reason for Visit",
+      "Medical History",
+      "Lifestyle",
+      "Signature"
+    ]
+  },
+  "hierarchical_data": {
+    "Patient Information": {
+      "Name": {
+        "key": "Name",
+        "parent": "root",
+        "child": "Name",
+        "type": "Unknown",
+        "coordinates": {
+          "x0": 42.84,
+          "y0": 48.6,
+          "x1": 427.8,
+          "y1": 65.28
+        },
+        "field_label": "Name",
+        "field_value": "",
+        "field_flags": 0,
+        "is_required": false,
+        "is_readonly": false
+      },
+      "Date of Birth": {
+        "key": "DOB MMDDYYYY",
+        "parent": "root",
+        "child": "DOB MMDDYYYY",
+        "type": "Unknown",
+        "coordinates": {
+          "x0": 527.4,
+          "y0": 48.6,
+          "x1": 602.52,
+          "y1": 65.28
+        },
+        "field_label": "DOB (MM/DD/YYYY):",
+        "field_value": "",
+        "field_flags": 0,
+        "is_required": false,
+        "is_readonly": false
+      },
+      "Gender": {
+        "key": "Gender",
+        "parent": "root",
+        "child": "Gender",
+        "type": "Unknown",
+        "coordinates": {
+          "x0": 16.68,
+          "y0": 80.16,
+          "x1": 83.4,
+          "y1": 92.52
+        },
+        "field_label": "Gender",
+        "field_value": "",
+        "field_flags": 0,
+        "is_required": false,
+        "is_readonly": false
+      },
+      "Header Information": {
+        "key": "undefined_6",
+        "parent": "root",
+        "child": "undefined_6",
+        "type": "Unknown",
+        "coordinates": {
+          "x0": 484.2,
+          "y0": 66.96,
+          "x1": 550.92,
+          "y1": 79.32
+        },
+        "field_label": "undefined",
+        "field_value": "",
+        "field_flags": 0,
+        "is_required": false,
+        "is_readonly": false
+      },
+      "Address": {
+        "key": "Address",
+        "parent": "root",
+        "child": "Address",
+        "type": "Unknown",
+        "coordinates": {
+          "x0": 55.68,
+          "y0": 98.88,
+          "x1": 427.8,
+          "y1": 115.56
+        },
+        "field_label": "Address:",
+        "field_value": "",
+        "field_flags": 0,
+        "is_required": false,
+        "is_readonly": false
+      },
+      "City": {
+        "key": "City",
+        "parent": "root",
+        "child": "City",
+        "type": "Unknown",
+        "coordinates": {
+          "x0": 447.36,
+          "y0": 98.88,
+          "x1": 602.52,
+          "y1": 115.56
+        },
+        "field_label": "City",
+        "field_value": "",
+        "field_flags": 0,
+        "is_required": false,
+        "is_readonly": false
+      },
+      "State": {
+        "key": "State",
+        "parent": "root",
+        "child": "State",
+        "type": "Unknown",
+        "coordinates": {
+          "x0": 42.24,
+          "y0": 116.88,
+          "x1": 88.08,
+          "y1": 134.28
+        },
+        "field_label": "State:",
+        "field_value": "",
+        "field_flags": 0,
+        "is_required": false,
+        "is_readonly": false
+      },
+      "Zip Code": {
+        "key": "Zip",
+        "parent": "root",
+        "child": "Zip",
+        "type": "Unknown",
+        "coordinates": {
+          "x0": 107.04,
+          "y0": 116.88,
+          "x1": 184.8,
+          "y1": 134.28
+        },
+        "field_label": "Zip:",
+        "field_value": "",
+        "field_flags": 0,
+        "is_required": false,
+        "is_readonly": false
+      },
+      "Phone": {
+        "key": "Phone",
+        "parent": "root",
+        "child": "Phone",
+        "type": "Unknown",
+        "coordinates": {
+          "x0": 218.88,
+          "y0": 116.88,
+          "x1": 602.52,
+          "y1": 134.28
+        },
+        "field_label": "Phone:",
+        "field_value": "",
+        "field_flags": 0,
+        "is_required": false,
+        "is_readonly": false
+      },
+      "Email": {
+        "key": "Email",
+        "parent": "root",
+        "child": "Email",
+        "type": "Unknown",
+        "coordinates": {
+          "x0": 43.92,
+          "y0": 135.6,
+          "x1": 184.8,
+          "y1": 153.0
+        },
+        "field_label": "Email:",
+        "field_value": "",
+        "field_flags": 0,
+        "is_required": false,
+        "is_readonly": false
+      },
+      "Emergency Contact": {
+        "key": "Emergency Contact Name",
+        "parent": "root",
+        "child": "Emergency Contact Name",
+        "type": "Unknown",
+        "coordinates": {
+          "x0": 136.2,
+          "y0": 154.32,
+          "x1": 427.8,
+          "y1": 171.72
+        },
+        "field_label": "Emergency Contact Name:",
+        "field_value": "",
+        "field_flags": 0,
+        "is_required": false,
+        "is_readonly": false
+      },
+      "Relationship": {
+        "key": "Relationship to Patient",
+        "parent": "root",
+        "child": "Relationship to Patient",
+        "type": "Unknown",
+        "coordinates": {
+          "x0": 116.16,
+          "y0": 173.04,
+          "x1": 602.52,
+          "y1": 189.72
+        },
+        "field_label": "Relationship to Patient",
+        "field_value": "",
+        "field_flags": 0,
+        "is_required": false,
+        "is_readonly": false
+      },
+      "Other": {
+        "Other": false
+      },
+      "Other_raw": [
+        {
+          "key": "Other",
+          "parent": "root",
+          "child": "Other",
+          "type": "Unknown",
+          "coordinates": {
+            "x0": 138.24,
+            "y0": 70.8,
+            "x1": 146.52,
+            "y1": 78.24
+          },
+          "field_label": "Other",
+          "field_value": "Off",
+          "field_flags": 49152,
+          "is_required": false,
+          "is_readonly": false
+        }
+      ]
+    },
+    "Insurance Information": {
+      "Policy Details": {
+        "key": "Provider",
+        "parent": "root",
+        "child": "Provider",
+        "type": "Unknown",
+        "coordinates": {
+          "x0": 56.16,
+          "y0": 209.88,
+          "x1": 184.8,
+          "y1": 226.56
+        },
+        "field_label": "Provider:",
+        "field_value": "",
+        "field_flags": 0,
+        "is_required": false,
+        "is_readonly": false
+      },
+      "Policy Number": {
+        "key": "Policy number",
+        "parent": "root",
+        "child": "Policy number",
+        "type": "Unknown",
+        "coordinates": {
+          "x0": 253.32,
+          "y0": 209.88,
+          "x1": 602.52,
+          "y1": 226.56
+        },
+        "field_label": "Policy number:",
+        "field_value": "",
+        "field_flags": 0,
+        "is_required": false,
+        "is_readonly": false
+      },
+      "Group Number": {
+        "key": "Group Number",
+        "parent": "root",
+        "child": "Group Number",
+        "type": "Unknown",
+        "coordinates": {
+          "x0": 85.08,
+          "y0": 227.88,
+          "x1": 184.8,
+          "y1": 245.28
+        },
+        "field_label": "Group Number:",
+        "field_value": "",
+        "field_flags": 0,
+        "is_required": false,
+        "is_readonly": false
+      },
+      "Policyholder Name": {
+        "key": "Policyholder Name",
+        "parent": "root",
+        "child": "Policyholder Name",
+        "type": "Unknown",
+        "coordinates": {
+          "x0": 271.08,
+          "y0": 227.88,
+          "x1": 602.52,
+          "y1": 245.28
+        },
+        "field_label": "Policyholder Name",
+        "field_value": "",
+        "field_flags": 0,
+        "is_required": false,
+        "is_readonly": false
+      }
+    },
+    "Reason for Visit": {
+      "Chief Complaint": {
+        "key": "Primary Reason for Visit",
+        "parent": "root",
+        "child": "Primary Reason for Visit",
+        "type": "Unknown",
+        "coordinates": {
+          "x0": 126.96,
+          "y0": 283.68,
+          "x1": 602.16,
+          "y1": 311.28
+        },
+        "field_label": "Primary Reason for Visit:",
+        "field_value": "",
+        "field_flags": 0,
+        "is_required": false,
+        "is_readonly": false
+      },
+      "Duration": {
+        "key": "How long have you had this issue",
+        "parent": "root",
+        "child": "How long have you had this issue",
+        "type": "Unknown",
+        "coordinates": {
+          "x0": 15.6,
+          "y0": 324.24,
+          "x1": 184.8,
+          "y1": 342.72
+        },
+        "field_label": "How long have you had this issue?",
+        "field_value": "",
+        "field_flags": 0,
+        "is_required": false,
+        "is_readonly": false
+      },
+      "Visit Information": {
+        "key": "Do you have any of the following conditions Check all that apply",
+        "parent": "root",
+        "child": "Do you have any of the following conditions Check all that apply",
+        "type": "Unknown",
+        "coordinates": {
+          "x0": 136.08,
+          "y0": 376.2,
+          "x1": 437.13,
+          "y1": 392.49
+        },
+        "field_label": "Do you have any of the following conditions? (Check all that apply",
+        "field_value": "",
+        "field_flags": 0,
+        "is_required": false,
+        "is_readonly": false
+      }
+    },
+    "Medical History": {
+      "Medications": {
+        "key": "If yes list medications",
+        "parent": "root",
+        "child": "If yes list medications",
+        "type": "Unknown",
+        "coordinates": {
+          "x0": 288.36,
+          "y0": 404.64,
+          "x1": 601.92,
+          "y1": 442.56
+        },
+        "field_label": "If yes, list medications:",
+        "field_value": "",
+        "field_flags": 4096,
+        "is_required": false,
+        "is_readonly": false
+      },
+      "Allergies": {
+        "Do you have any allergies": false,
+        "Yes": false,
+        "hospitalizations": false
+      },
+      "Surgeries": {
+        "key": "If yes list procedures and dates",
+        "parent": "root",
+        "child": "If yes list procedures and dates",
+        "type": "Unknown",
+        "coordinates": {
+          "x0": 331.44,
+          "y0": 481.65,
+          "x1": 602.16,
+          "y1": 513.72
+        },
+        "field_label": "If yes, list procedures and dates:",
+        "field_value": "",
+        "field_flags": 0,
+        "is_required": false,
+        "is_readonly": false
+      },
+      "Conditions": {
+        "key": "If yes please describe",
+        "parent": "root",
+        "child": "If yes please describe",
+        "type": "Unknown",
+        "coordinates": {
+          "x0": 120.18,
+          "y0": 637.19,
+          "x1": 602.52,
+          "y1": 650.66
+        },
+        "field_label": "If yes, please describe:",
+        "field_value": "",
+        "field_flags": 0,
+        "is_required": false,
+        "is_readonly": false
+      },
+      "Hypertension": {
+        "Hypertension": false,
+        "Heart Disease": false
+      },
+      "Hypertension_raw": [
+        {
+          "key": "Hypertension",
+          "parent": "root",
+          "child": "Hypertension",
+          "type": "Text",
+          "coordinates": {
+            "x0": 440.04,
+            "y0": 366.72,
+            "x1": 448.32,
+            "y1": 374.16
+          },
+          "field_label": "Hypertension",
+          "field_value": "",
+          "field_flags": 0,
+          "is_required": false,
+          "is_readonly": false
+        },
+        {
+          "key": "Heart Disease",
+          "parent": "root",
+          "child": "Heart Disease",
+          "type": "Text",
+          "coordinates": {
+            "x0": 517.2,
+            "y0": 366.72,
+            "x1": 525.48,
+            "y1": 374.16
+          },
+          "field_label": "Heart Disease",
+          "field_value": "",
+          "field_flags": 0,
+          "is_required": false,
+          "is_readonly": false
+        }
+      ],
+      "Asthma": {
+        "Asthma": false
+      },
+      "Asthma_raw": [
+        {
+          "key": "Asthma",
+          "parent": "root",
+          "child": "Asthma",
+          "type": "Text",
+          "coordinates": {
+            "x0": 564.96,
+            "y0": 366.72,
+            "x1": 573.24,
+            "y1": 374.16
+          },
+          "field_label": "Asthma",
+          "field_value": "",
+          "field_flags": 0,
+          "is_required": false,
+          "is_readonly": false
+        }
+      ],
+      "Cancer": {
+        "Cancer": false,
+        "Stroke": false,
+        "undefined": false
+      },
+      "Cancer_raw": [
+        {
+          "key": "Cancer",
+          "parent": "root",
+          "child": "Cancer",
+          "type": "Text",
+          "coordinates": {
+            "x0": 51.6,
+            "y0": 380.04,
+            "x1": 60.0,
+            "y1": 387.48
+          },
+          "field_label": "Cancer",
+          "field_value": "",
+          "field_flags": 0,
+          "is_required": false,
+          "is_readonly": false
+        },
+        {
+          "key": "Stroke",
+          "parent": "root",
+          "child": "Stroke",
+          "type": "Text",
+          "coordinates": {
+            "x0": 94.44,
+            "y0": 380.04,
+            "x1": 102.72,
+            "y1": 387.48
+          },
+          "field_label": "Stroke",
+          "field_value": "",
+          "field_flags": 0,
+          "is_required": false,
+          "is_readonly": false
+        },
+        {
+          "key": "undefined_18",
+          "parent": "root",
+          "child": "undefined_18",
+          "type": "Text",
+          "coordinates": {
+            "x0": 78.36,
+            "y0": 421.2,
+            "x1": 86.64,
+            "y1": 428.64
+          },
+          "field_label": "undefined",
+          "field_value": "",
+          "field_flags": 0,
+          "is_required": false,
+          "is_readonly": false
+        },
+        {
+          "key": "undefined_19",
+          "parent": "root",
+          "child": "undefined_19",
+          "type": "Text",
+          "coordinates": {
+            "x0": 108.48,
+            "y0": 421.2,
+            "x1": 116.76,
+            "y1": 428.64
+          },
+          "field_label": "undefined",
+          "field_value": "",
+          "field_flags": 0,
+          "is_required": false,
+          "is_readonly": false
+        }
+      ],
+      "Allergies_raw": [
+        {
+          "key": "Do you have any allergies",
+          "parent": "root",
+          "child": "Do you have any allergies",
+          "type": "Text",
+          "coordinates": {
+            "x0": 140.04,
+            "y0": 447.72,
+            "x1": 148.32,
+            "y1": 455.16
+          },
+          "field_label": "Do you have any allergies",
+          "field_value": "",
+          "field_flags": 0,
+          "is_required": false,
+          "is_readonly": false
+        },
+        {
+          "key": "Yes",
+          "parent": "root",
+          "child": "Yes",
+          "type": "Text",
+          "coordinates": {
+            "x0": 170.16,
+            "y0": 447.72,
+            "x1": 178.44,
+            "y1": 455.16
+          },
+          "field_label": "Yes",
+          "field_value": "",
+          "field_flags": 0,
+          "is_required": false,
+          "is_readonly": false
+        },
+        {
+          "key": "hospitalizations",
+          "parent": "root",
+          "child": "hospitalizations",
+          "type": "Text",
+          "coordinates": {
+            "x0": 93.36,
+            "y0": 498.48,
+            "x1": 101.64,
+            "y1": 505.92
+          },
+          "field_label": "hospitalizations",
+          "field_value": "",
+          "field_flags": 0,
+          "is_required": false,
+          "is_readonly": false
+        },
+        {
+          "key": "Yes_2",
+          "parent": "root",
+          "child": "Yes_2",
+          "type": "Text",
+          "coordinates": {
+            "x0": 123.48,
+            "y0": 498.48,
+            "x1": 131.76,
+            "y1": 505.92
+          },
+          "field_label": "Yes",
+          "field_value": "",
+          "field_flags": 0,
+          "is_required": false,
+          "is_readonly": false
+        }
+      ]
+    },
+    "Lifestyle": {
+      "Occupation": {
+        "key": "Occupation",
+        "parent": "root",
+        "child": "Occupation",
+        "type": "Unknown",
+        "coordinates": {
+          "x0": 69.48,
+          "y0": 588.6,
+          "x1": 602.52,
+          "y1": 606.0
+        },
+        "field_label": "Occupation:",
+        "field_value": "",
+        "field_flags": 0,
+        "is_required": false,
+        "is_readonly": false
+      },
+      "Checkbox Group undefined": {
+        "undefined": false
+      },
+      "Checkbox Group undefined_raw": [
+        {
+          "key": "undefined_28",
+          "parent": "root",
+          "child": "undefined_28",
+          "type": "Text",
+          "coordinates": {
+            "x0": 422.88,
+            "y0": 611.4,
+            "x1": 431.16,
+            "y1": 618.84
+          },
+          "field_label": "undefined",
+          "field_value": "",
+          "field_flags": 0,
+          "is_required": false,
+          "is_readonly": false
+        },
+        {
+          "key": "undefined_29",
+          "parent": "root",
+          "child": "undefined_29",
+          "type": "Text",
+          "coordinates": {
+            "x0": 453.0,
+            "y0": 611.4,
+            "x1": 461.4,
+            "y1": 618.84
+          },
+          "field_label": "undefined",
+          "field_value": "",
+          "field_flags": 0,
+          "is_required": false,
+          "is_readonly": false
+        }
+      ]
+    },
+    "Signature": {
+      "Signature Section": {
+        "key": "I confirm that the information provided is accurate to the best of my knowledge",
+        "parent": "root",
+        "child": "I confirm that the information provided is accurate to the best of my knowledge",
+        "type": "Unknown",
+        "coordinates": {
+          "x0": 365.16,
+          "y0": 729.6,
+          "x1": 602.52,
+          "y1": 747.0
+        },
+        "field_label": "I confirm that the information provided is accurate to the best of my knowledge.",
+        "field_value": "",
+        "field_flags": 0,
+        "is_required": false,
+        "is_readonly": false
+      },
+      "Date": {
+        "key": "Date",
+        "parent": "root",
+        "child": "Date",
+        "type": "Unknown",
+        "coordinates": {
+          "x0": 454.32,
+          "y0": 748.56,
+          "x1": 602.28,
+          "y1": 771.72
+        },
+        "field_label": "Date:",
+        "field_value": "",
+        "field_flags": 0,
+        "is_required": false,
+        "is_readonly": false
+      }
+    }
+  },
+  "dummy_filled_data": {
+    "Patient Information": {
+      "Name": {
+        "Checked": false
+      },
+      "Date of Birth": {
+        "Checked": false
+      },
+      "Gender": {
+        "Male": true,
+        "Female": false,
+        "Other": false
+      },
+      "Header Information": {
+        "Checked": false
+      },
+      "Address": {
+        "Checked": false
+      },
+      "City": {
+        "Checked": false
+      },
+      "State": {
+        "Checked": false
+      },
+      "Zip Code": {
+        "Checked": false
+      },
+      "Phone": {
+        "Checked": true
+      },
+      "Email": {
+        "Checked": true
+      },
+      "Emergency Contact": {
+        "Checked": true
+      },
+      "Relationship": {
+        "Checked": true
+      },
+      "Other": {
+        "Checked": false
+      }
+    },
+    "Insurance Information": {
+      "Policy Details": {
+        "Checked": true
+      },
+      "Policy Number": {
+        "Checked": false
+      },
+      "Group Number": {
+        "Checked": true
+      },
+      "Policyholder Name": {
+        "Checked": false
+      }
+    },
+    "Reason for Visit": {
+      "Chief Complaint": {
+        "Checked": true
+      },
+      "Duration": {
+        "Checked": false
+      },
+      "Visit Information": {
+        "Checked": true
+      }
+    },
+    "Medical History": {
+      "Medications": {
+        "Checked": false
+      },
+      "Allergies": {
+        "Checked": true
+      },
+      "Surgeries": {
+        "Checked": true
+      },
+      "Conditions": {
+        "Checked": true
+      },
+      "Hypertension": {
+        "Hypertension": true
+      },
+      "Asthma": {
+        "Asthma": true
+      },
+      "Cancer": {
+        "Cancer": false
+      }
+    },
+    "Lifestyle": {
+      "Occupation": {
+        "Checked": true
+      },
+      "Checkbox Group undefined": {
+        "Checked": false
+      }
+    },
+    "Signature": {
+      "Signature Section": {
+        "Checked": false
+      },
+      "Date": {
+        "Checked": true
+      }
+    }
+  }
+}
